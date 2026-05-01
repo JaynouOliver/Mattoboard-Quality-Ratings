@@ -1,0 +1,165 @@
+[
+  {
+    "id": "pair5-current-PRO",
+    "label": "pair5-current-PRO",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_e879fcc7-5063-4fe7-80c4-b8f4bf339a9b.png",
+    "model": "gemini-pro",
+    "modelUsed": "gemini-3-pro-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "Contemporary fashion boutique designed as an art gallery, centered around a monumental surreal landscape painting featuring topiary gardens and classical scenery. Moss green textiles, cream lacquer plinths, sculptural benches, and brushed steel architectural frames create a poetic retail environment.\n\n",
+    "roomGenerationPrompt": "A serene contemporary fashion boutique is designed as a single gallery-like room organized around a monumental surreal landscape painting of topiary gardens and classical scenery on the main wall. Matte cream plaster walls and a continuous moss green velvety carpet create a calm, grassy foundation, with light natural wood shelves in fine straight grain lining one side, sparsely displaying shoes as if they were small sculptures. In the center, cream lacquer plinths and low, monolithic sculptural benches with smooth moss green leather upholstery are arranged in a precise grid, their sharp edges catching gentle highlights while maintaining generous circulation paths. Brushed stainless-steel architectural frames and a discreet elevator door introduce a cool, satin sheen that contrasts subtly with the soft, absorbent textures of carpet and upholstery. Ultra-minimal product styling features single black sculptural handbags and a few carefully placed objects on plinths, allowing the surreal painting’s lush greens, soft sky gradients, and painterly brushwork to remain the quiet focal point. Natural light filters from a large, unseen opening, complemented by concealed linear ceiling lights that wash the walls and artwork, creating deep but soft shadows and an overall contemplative, poetic atmosphere.",
+    "ts": 1777610408061
+  },
+  {
+    "id": "pair5-current-FLASH",
+    "label": "pair5-current-FLASH",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_33211302-0eea-4f4f-a908-85375bb8cf28.png",
+    "model": "3.1",
+    "modelUsed": "gemini-3.1-flash-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "Contemporary fashion boutique designed as an art gallery, centered around a monumental surreal landscape painting featuring topiary gardens and classical scenery. Moss green textiles, cream lacquer plinths, sculptural benches, and brushed steel architectural frames create a poetic retail environment.\n\n",
+    "roomGenerationPrompt": "A serene contemporary fashion boutique is designed as a single gallery-like room organized around a monumental surreal landscape painting of topiary gardens and classical scenery on the main wall. Matte cream plaster walls and a continuous moss green velvety carpet create a calm, grassy foundation, with light natural wood shelves in fine straight grain lining one side, sparsely displaying shoes as if they were small sculptures. In the center, cream lacquer plinths and low, monolithic sculptural benches with smooth moss green leather upholstery are arranged in a precise grid, their sharp edges catching gentle highlights while maintaining generous circulation paths. Brushed stainless-steel architectural frames and a discreet elevator door introduce a cool, satin sheen that contrasts subtly with the soft, absorbent textures of carpet and upholstery. Ultra-minimal product styling features single black sculptural handbags and a few carefully placed objects on plinths, allowing the surreal painting’s lush greens, soft sky gradients, and painterly brushwork to remain the quiet focal point. Natural light filters from a large, unseen opening, complemented by concealed linear ceiling lights that wash the walls and artwork, creating deep but soft shadows and an overall contemplative, poetic atmosphere.",
+    "ts": 1777610377879
+  },
+  {
+    "id": "pair5-midFeb-PRO",
+    "label": "pair5-midFeb-PRO",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_37df9c33-3982-4ae3-9a5e-c9af1227525d.png",
+    "model": "gemini-pro",
+    "modelUsed": "gemini-3-pro-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "Contemporary fashion boutique designed as an art gallery, centered around a monumental surreal landscape painting featuring topiary gardens and classical scenery. Moss green textiles, cream lacquer plinths, sculptural benches, and brushed steel architectural frames create a poetic retail environment.",
+    "roomGenerationPrompt": "Create a serene contemporary fashion boutique envisioned as a single gallery-like room, organized around a monumental surreal landscape painting of manicured topiary gardens and a distant neoclassical villa on the main wall. The floor is covered in a continuous moss green carpet with a soft, velvety pile that absorbs sound and light, contrasting with low cream lacquer plinths and monolithic sculptural benches that have gently radiused edges and a subtle reflective sheen. Along one side, minimalist light wood shelving with a fine linear grain and a matte finish displays a few carefully spaced garments and accessories, while brushed stainless-steel architectural frames and door panels introduce a cool, precise metallic accent. Hero fashion pieces such as a single structured handbag, a pair of sculptural heels, and one or two small ceramic bowls are presented on isolated plinths like art objects, leaving generous negative space around them. The painting’s lush garden greens and soft, clouded sky tones are echoed in moss green textiles and a few upholstered off‑white seating elements in tightly woven fabric, whose smooth surfaces catch gentle natural light from a high, unseen window. Lighting is diffuse and museum-like, with concealed ceiling tracks and wall washers that create soft shadows on the plinths and emphasize the texture of the painted foliage without producing glare. The overall atmosphere is calm, contemplative, and slightly dreamlike, with clear circulation paths and unobstructed sightlines that allow the artwork and the fashion pieces to remain the clear visual focus.",
+    "ts": 1777610346931
+  },
+  {
+    "id": "pair5-midFeb-FLASH",
+    "label": "pair5-midFeb-FLASH",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_106b6415-d7ec-4435-a5c0-f6c63cee3d94.png",
+    "model": "3.1",
+    "modelUsed": "gemini-3.1-flash-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "Contemporary fashion boutique designed as an art gallery, centered around a monumental surreal landscape painting featuring topiary gardens and classical scenery. Moss green textiles, cream lacquer plinths, sculptural benches, and brushed steel architectural frames create a poetic retail environment.",
+    "roomGenerationPrompt": "Create a serene contemporary fashion boutique envisioned as a single gallery-like room, organized around a monumental surreal landscape painting of manicured topiary gardens and a distant neoclassical villa on the main wall. The floor is covered in a continuous moss green carpet with a soft, velvety pile that absorbs sound and light, contrasting with low cream lacquer plinths and monolithic sculptural benches that have gently radiused edges and a subtle reflective sheen. Along one side, minimalist light wood shelving with a fine linear grain and a matte finish displays a few carefully spaced garments and accessories, while brushed stainless-steel architectural frames and door panels introduce a cool, precise metallic accent. Hero fashion pieces such as a single structured handbag, a pair of sculptural heels, and one or two small ceramic bowls are presented on isolated plinths like art objects, leaving generous negative space around them. The painting’s lush garden greens and soft, clouded sky tones are echoed in moss green textiles and a few upholstered off‑white seating elements in tightly woven fabric, whose smooth surfaces catch gentle natural light from a high, unseen window. Lighting is diffuse and museum-like, with concealed ceiling tracks and wall washers that create soft shadows on the plinths and emphasize the texture of the painted foliage without producing glare. The overall atmosphere is calm, contemplative, and slightly dreamlike, with clear circulation paths and unobstructed sightlines that allow the artwork and the fashion pieces to remain the clear visual focus.",
+    "ts": 1777610316713
+  },
+  {
+    "id": "pair4-current-PRO",
+    "label": "pair4-current-PRO",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_48d149aa-bbc3-46ad-b4ad-a6a242513433.png",
+    "model": "gemini-pro",
+    "modelUsed": "gemini-3-pro-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "living room following the reference images with Quilton Sofa Collection by Doshi Levien",
+    "roomGenerationPrompt": "A serene contemporary modern living room is organized around the Quilton Sofa Collection by Doshi Levien, with one low, modular configuration in rich denim blue wool-blend upholstery and another in soft off‑white, their deep tufting and rounded blocks catching gentle side light. The space features seamless light grey poured concrete flooring and a large blue-and-cream check flat-woven rug that anchors the main seating zone, adding a single quiet graphic gesture. Full-height glass panes span the main wall, framed by slim black metal mullions and opening onto lush greenery, while a projecting concrete soffit and a few dark structural columns subtly emphasize the indoor–outdoor connection. One wall and portions of the ceiling are clad in warm, light oak plywood with a pronounced horizontal grain, creating a calm, tactile backdrop to the sculptural sofas. A low rectangular coffee table with a dark lacquered metal base and simple, flat top sits centrally, holding just a small stack of books and a single ceramic object. Nearby, a white powder-coated metal side table with a fine profile supports a carafe and glass, paired with a slim white floor lamp whose soft pool of light complements the predominantly natural daylight and the deep yet realistic shadows in the room. The overall mood is airy, contemplative, and uncluttered, with every element carefully placed to preserve open sightlines and a continuous flow between interior and landscape.",
+    "ts": 1777610288831
+  },
+  {
+    "id": "pair4-current-FLASH",
+    "label": "pair4-current-FLASH",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_05dcd51d-f94a-4b85-924b-aae0252ac06a.png",
+    "model": "3.1",
+    "modelUsed": "gemini-3.1-flash-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "living room following the reference images with Quilton Sofa Collection by Doshi Levien",
+    "roomGenerationPrompt": "A serene contemporary modern living room is organized around the Quilton Sofa Collection by Doshi Levien, with one low, modular configuration in rich denim blue wool-blend upholstery and another in soft off‑white, their deep tufting and rounded blocks catching gentle side light. The space features seamless light grey poured concrete flooring and a large blue-and-cream check flat-woven rug that anchors the main seating zone, adding a single quiet graphic gesture. Full-height glass panes span the main wall, framed by slim black metal mullions and opening onto lush greenery, while a projecting concrete soffit and a few dark structural columns subtly emphasize the indoor–outdoor connection. One wall and portions of the ceiling are clad in warm, light oak plywood with a pronounced horizontal grain, creating a calm, tactile backdrop to the sculptural sofas. A low rectangular coffee table with a dark lacquered metal base and simple, flat top sits centrally, holding just a small stack of books and a single ceramic object. Nearby, a white powder-coated metal side table with a fine profile supports a carafe and glass, paired with a slim white floor lamp whose soft pool of light complements the predominantly natural daylight and the deep yet realistic shadows in the room. The overall mood is airy, contemplative, and uncluttered, with every element carefully placed to preserve open sightlines and a continuous flow between interior and landscape.",
+    "ts": 1777610261673
+  },
+  {
+    "id": "pair3-current-PRO",
+    "label": "pair3-current-PRO",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_bcd0d211-066a-415e-a5a1-37ca721e1cd8.png",
+    "model": "gemini-pro",
+    "modelUsed": "gemini-3-pro-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "High-end fashion showroom featuring brushed steel portals, cream lacquer display plinths, walnut wall cabinetry, smoked glass fitting rooms, leather seating, and curated accessory displays under gallery spot lighting.\n",
+    "roomGenerationPrompt": "A serene high-end fashion showroom with a single open space organized around a sequence of brushed steel portals framing the main circulation axis. Cream lacquer display plinths and low monolithic benches are spaced generously on a muted green-blue low-pile carpet, each plinth showcasing a single sculptural leather handbag under focused gallery spot lighting. Along one wall, warm light-walnut veneer cabinetry with vertical paneling and integrated shelving provides a calm backdrop, its straight grain subtly catching the soft, diffused linear LED lighting recessed in the ceiling. Opposite, smoked glass fitting room volumes with slender steel trims create semi-reflective, slightly tinted surfaces that deepen the perspective and introduce a discreet sense of privacy. A compact consultation area features black matte metal-framed lounge chairs with supple black leather seats and a slim satin-metal table, where a classical bust sculpture, a pleated fabric-shaded lamp, and a few black ceramic bowls add tactile contrast. The walls are matte cream with a gentle, even finish, and natural daylight filters in from an unseen source, balanced with controlled accent lighting to keep shadows deep yet flattering and to maintain a quiet, gallery-like exclusivity focused on the merchandise.",
+    "ts": 1777610228143
+  },
+  {
+    "id": "pair3-current-FLASH",
+    "label": "pair3-current-FLASH",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_c0194636-3e3c-4ad6-877a-939e947326fd.png",
+    "model": "3.1",
+    "modelUsed": "gemini-3.1-flash-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "High-end fashion showroom featuring brushed steel portals, cream lacquer display plinths, walnut wall cabinetry, smoked glass fitting rooms, leather seating, and curated accessory displays under gallery spot lighting.\n",
+    "roomGenerationPrompt": "A serene high-end fashion showroom with a single open space organized around a sequence of brushed steel portals framing the main circulation axis. Cream lacquer display plinths and low monolithic benches are spaced generously on a muted green-blue low-pile carpet, each plinth showcasing a single sculptural leather handbag under focused gallery spot lighting. Along one wall, warm light-walnut veneer cabinetry with vertical paneling and integrated shelving provides a calm backdrop, its straight grain subtly catching the soft, diffused linear LED lighting recessed in the ceiling. Opposite, smoked glass fitting room volumes with slender steel trims create semi-reflective, slightly tinted surfaces that deepen the perspective and introduce a discreet sense of privacy. A compact consultation area features black matte metal-framed lounge chairs with supple black leather seats and a slim satin-metal table, where a classical bust sculpture, a pleated fabric-shaded lamp, and a few black ceramic bowls add tactile contrast. The walls are matte cream with a gentle, even finish, and natural daylight filters in from an unseen source, balanced with controlled accent lighting to keep shadows deep yet flattering and to maintain a quiet, gallery-like exclusivity focused on the merchandise.",
+    "ts": 1777610208060
+  },
+  {
+    "id": "pair3-midFeb-PRO",
+    "label": "pair3-midFeb-PRO",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_20a85c7d-9d21-4256-8a81-01e0fe2e1397.png",
+    "model": "gemini-pro",
+    "modelUsed": "gemini-3-pro-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "High-end fashion showroom featuring brushed steel portals, cream lacquer display plinths, walnut wall cabinetry, smoked glass fitting rooms, leather seating, and curated accessory displays under gallery spot lighting.",
+    "roomGenerationPrompt": "A high-end fashion retail showroom is organized as a single, elongated gallery space with a clear axial view, where a series of brushed steel portals rhythmically frame circulation and softly reflect light. The floor is covered in a muted green-blue soft pile carpet, grounding matte cream lacquer plinths that rise as crisp monoliths to display single handbags or shoes with generous negative space. Along one wall, warm medium-tone walnut cabinetry with precise linear grain integrates hanging rails, concealed storage, and slim open niches, while opposite, smoked glass fitting room volumes with subtle bronze tint and integrated vertical LED strips create a quiet, private glow. Low, curved cream lacquer benches with smooth light leather upholstery sit centrally as sculptural seating islands, their soft edges catching diffused natural light from an unseen storefront and focused gallery spot lighting above. Black matte metal details—slender legs, pulls, and discrete hardware—add graphic precision without disrupting the serene, tonal palette. A few carefully placed sculptural objects and a single statement table lamp on a brushed steel-topped console complete the curated, intimate atmosphere, with all surfaces reading as durable, easy to clean, and meticulously aligned to a minimalist luxury boutique language.",
+    "ts": 1777610177553
+  },
+  {
+    "id": "pair3-midFeb-FLASH",
+    "label": "pair3-midFeb-FLASH",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_7f88150d-f18d-4550-b53e-405de718d51e.png",
+    "model": "3.1",
+    "modelUsed": "gemini-3.1-flash-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "High-end fashion showroom featuring brushed steel portals, cream lacquer display plinths, walnut wall cabinetry, smoked glass fitting rooms, leather seating, and curated accessory displays under gallery spot lighting.",
+    "roomGenerationPrompt": "A high-end fashion retail showroom is organized as a single, elongated gallery space with a clear axial view, where a series of brushed steel portals rhythmically frame circulation and softly reflect light. The floor is covered in a muted green-blue soft pile carpet, grounding matte cream lacquer plinths that rise as crisp monoliths to display single handbags or shoes with generous negative space. Along one wall, warm medium-tone walnut cabinetry with precise linear grain integrates hanging rails, concealed storage, and slim open niches, while opposite, smoked glass fitting room volumes with subtle bronze tint and integrated vertical LED strips create a quiet, private glow. Low, curved cream lacquer benches with smooth light leather upholstery sit centrally as sculptural seating islands, their soft edges catching diffused natural light from an unseen storefront and focused gallery spot lighting above. Black matte metal details—slender legs, pulls, and discrete hardware—add graphic precision without disrupting the serene, tonal palette. A few carefully placed sculptural objects and a single statement table lamp on a brushed steel-topped console complete the curated, intimate atmosphere, with all surfaces reading as durable, easy to clean, and meticulously aligned to a minimalist luxury boutique language.",
+    "ts": 1777610147980
+  },
+  {
+    "id": "pair2-current-PRO",
+    "label": "pair2-current-PRO",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_cda12a84-1b4a-4043-a81e-7dcb88161eb1.png",
+    "model": "gemini-pro",
+    "modelUsed": "gemini-3-pro-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "living room following my mood board",
+    "roomGenerationPrompt": "Create a 1970s-inspired contemporary living room with a warm, intimate atmosphere, centered around a low-slung modular sofa in plush chocolate brown velvet with deep, loungey cushions. Wrap the main wall in medium-tone wood paneling and pair it with herringbone wood flooring in a slightly lighter, honeyed shade, both showing subtle grain and a soft matte sheen that catches afternoon light. Anchor the seating area with a dense wool checkerboard rug in cream, taupe, and muted terracotta, layered over a larger flat-woven sisal-style rug for added texture and warmth. Place a chunky stone or marble coffee table with bold veining and rounded edges in front of the sofa, flanked by a compact side chair in slate or dusty blue boucle that adds a gentle cool contrast. Overhead, hang a large paper or fabric lantern pendant that diffuses a warm glow, complemented by one or two sculptural floor or table lamps treated as art objects. Add a single oversized abstract artwork with geometric forms in soft neutrals and burnt tones, and style the space with a few smooth glazed ceramic pieces and minimal cushions, keeping surfaces open and the overall composition calm, tactile, and subtly playful.",
+    "ts": 1777610116827
+  },
+  {
+    "id": "pair2-current-FLASH",
+    "label": "pair2-current-FLASH",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_f665254e-0bcd-4813-b703-10ba3da5c36a.png",
+    "model": "3.1",
+    "modelUsed": "gemini-3.1-flash-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "living room following my mood board",
+    "roomGenerationPrompt": "Create a 1970s-inspired contemporary living room with a warm, intimate atmosphere, centered around a low-slung modular sofa in plush chocolate brown velvet with deep, loungey cushions. Wrap the main wall in medium-tone wood paneling and pair it with herringbone wood flooring in a slightly lighter, honeyed shade, both showing subtle grain and a soft matte sheen that catches afternoon light. Anchor the seating area with a dense wool checkerboard rug in cream, taupe, and muted terracotta, layered over a larger flat-woven sisal-style rug for added texture and warmth. Place a chunky stone or marble coffee table with bold veining and rounded edges in front of the sofa, flanked by a compact side chair in slate or dusty blue boucle that adds a gentle cool contrast. Overhead, hang a large paper or fabric lantern pendant that diffuses a warm glow, complemented by one or two sculptural floor or table lamps treated as art objects. Add a single oversized abstract artwork with geometric forms in soft neutrals and burnt tones, and style the space with a few smooth glazed ceramic pieces and minimal cushions, keeping surfaces open and the overall composition calm, tactile, and subtly playful.",
+    "ts": 1777610095726
+  },
+  {
+    "id": "pair1-current-PRO",
+    "label": "pair1-current-PRO",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_ecabb129-2403-4fab-a574-16b9f39153a7.png",
+    "model": "gemini-pro",
+    "modelUsed": "gemini-3-pro-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "Semi open living room immersed in the forest, calm, natural, and airy. Blend the soft neutral furniture and stone textures of ref image 1 with the warm ceilings, columns, and lush greenery of ref image 2.\n",
+    "roomGenerationPrompt": "A serene semi-open living room lounge is oriented toward a dense forest garden, with floor-to-ceiling dark metal-framed sliding glass walls dissolving the boundary between interior and nature. The space is anchored by a large, tightly woven warm beige rug over a polished light concrete floor, supporting a monolithic light-beige travertine coffee table block with soft linear veining, topped by a crisp-edged clear glass slab that subtly reflects surrounding greenery. Low-slung cream upholstered armchairs with pillowy quilting and dark oiled wood frames face the view, while a sculptural lounge chair with woven cane seat and back and a black curved frame sits slightly off-axis, styled with layered neutral cushions. The ceiling is a warm-toned plaster or wood with integrated recessed downlights, and robust slightly weathered concrete or wood-clad columns punctuate the perimeter, adding quiet structural rhythm and echoing the verticality of the surrounding trees. A small, simple wooden side table and a single sculptural object beneath the glass coffee table provide minimal, intentional decor, allowing the clean lines and material richness to remain the focus. Soft natural light filters through the foliage, casting gentle, dappled shadows across the stone, concrete, and textiles, creating an airy, contemplative, resort-like atmosphere with strong axial views into the lush green landscape.",
+    "ts": 1777610063175
+  },
+  {
+    "id": "pair1-current-FLASH",
+    "label": "pair1-current-FLASH",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_7b9ade4d-83c5-4065-bb4e-ffebdef9accf.png",
+    "model": "3.1",
+    "modelUsed": "gemini-3.1-flash-image-preview",
+    "scenario": "imagesReferences",
+    "brief": "Semi open living room immersed in the forest, calm, natural, and airy. Blend the soft neutral furniture and stone textures of ref image 1 with the warm ceilings, columns, and lush greenery of ref image 2.\n",
+    "roomGenerationPrompt": "A serene semi-open living room lounge is oriented toward a dense forest garden, with floor-to-ceiling dark metal-framed sliding glass walls dissolving the boundary between interior and nature. The space is anchored by a large, tightly woven warm beige rug over a polished light concrete floor, supporting a monolithic light-beige travertine coffee table block with soft linear veining, topped by a crisp-edged clear glass slab that subtly reflects surrounding greenery. Low-slung cream upholstered armchairs with pillowy quilting and dark oiled wood frames face the view, while a sculptural lounge chair with woven cane seat and back and a black curved frame sits slightly off-axis, styled with layered neutral cushions. The ceiling is a warm-toned plaster or wood with integrated recessed downlights, and robust slightly weathered concrete or wood-clad columns punctuate the perimeter, adding quiet structural rhythm and echoing the verticality of the surrounding trees. A small, simple wooden side table and a single sculptural object beneath the glass coffee table provide minimal, intentional decor, allowing the clean lines and material richness to remain the focus. Soft natural light filters through the foliage, casting gentle, dappled shadows across the stone, concrete, and textiles, creating an airy, contemplative, resort-like atmosphere with strong axial views into the lush green landscape.",
+    "ts": 1777610040427
+  },
+  {
+    "id": "baseline",
+    "label": "baseline",
+    "imageUrl": "https://storage.googleapis.com/mattoboard-b8284.appspot.com/debug_room_render_fd29ff93-f50a-4801-a8c2-0aab0f9f19f4.png",
+    "scenario": "imagesReferences",
+    "brief": "High-end fashion showroom featuring brushed steel portals, cream lacquer display plinths, walnut wall cabinetry, smoked glass fitting rooms, leather seating, and curated accessory displays under gallery spot lighting.\n",
+    "roomGenerationPrompt": "A serene high-end fashion showroom with a single open space organized around a sequence of brushed steel portals framing the main circulation axis. Cream lacquer display plinths and low monolithic benches are spaced generously on a muted green-blue low-pile carpet, each plinth showcasing a single sculptural leather handbag under focused gallery spot lighting. Along one wall, warm light-walnut veneer cabinetry with vertical paneling and integrated shelving provides a calm backdrop, its straight grain subtly catching the soft, diffused linear LED lighting recessed in the ceiling. Opposite, smoked glass fitting room volumes with slender steel trims create semi-reflective, slightly tinted surfaces that deepen the perspective and introduce a discreet sense of privacy. A compact consultation area features black matte metal-framed lounge chairs with supple black leather seats and a slim satin-metal table, where a classical bust sculpture, a pleated fabric-shaded lamp, and a few black ceramic bowls add tactile contrast. The walls are matte cream with a gentle, even finish, and natural daylight filters in from an unseen source, balanced with controlled accent lighting to keep shadows deep yet flattering and to maintain a quiet, gallery-like exclusivity focused on the merchandise.",
+    "ts": 1777602685383
+  }
+]
